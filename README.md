@@ -13,7 +13,7 @@ Actualmente enfocado en:
 - 🎨 Full Stack Development
 - 🔍 Systems Analysis
 - 🗄️ Database Management
-- 🐳 DevOps & Containerization
+- 🐳 DevOps
 - ☁️ AWS & Cloud Computing
 - 🔄 CI/CD & Process Automation
 
